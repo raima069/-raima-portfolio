@@ -1,17 +1,48 @@
-# Raima Islam | Portfolio
+# Raima Islam | Academic & Professional Portfolio
 
-VS Code-এ এই ফোল্ডার খুলে Terminal → New Terminal থেকে চালাও।
+Welcome to my personal portfolio!
 
-```
-py -m http.server 5500 --bind 127.0.0.1
-```
+I am an undergraduate student in Computing and Information Systems (CIS) at Daffodil International University, majoring in Artificial Intelligence.
 
-Python 3 ইনস্টল থাকলে ব্রাউজারে http://127.0.0.1:5500/ খোলো। সার্ভার বন্ধ করতে Ctrl+C। বিকল্প হিসেবে Live Server দিয়ে index.html খোলো।
+I am passionate about Artificial Intelligence, Machine Learning, Software Engineering, and developing practical technology solutions.
 
-## পরিবর্তন
+## Portfolio Highlights
 
-- index.html-এ লেখা এবং style.css-এ ডিজাইন রয়েছে।
-- script.js-এ videoCV এর খালি উদ্ধৃতির মাঝে YouTube Share লিংক বসাও। More → Video CV থেকে দেখো।
-- ছবি যোগ করতে একই ফোল্ডারে ছবি রাখো এবং photo এর মানে ফাইলের নাম দাও।
-- certificates ফোল্ডারের চারটি PDF সাইটের সঙ্গে রেখো।
-- GitHub Pages-এর জন্য রিপোজিটরির মূল ফোল্ডারে index.html রাখো। পাবলিক করার আগে ইমেইল, ফলাফল ও সার্টিফিকেট দেখে নাও।
+- About Me
+- Academic Background
+- Technical Skills
+- Academic Projects
+- Professional Certifications
+- Career Mapping
+- Video CV
+- Contact Information
+
+## Featured Projects
+
+- Calorie Burn Prediction using Machine Learning
+- Message Encryption and Integrity
+- IoT-Based Smart Waste Management System
+- Linux Administration and Web Hosting
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Career Interests
+
+- Artificial Intelligence
+- Machine Learning
+- Software Engineering
+- Network Security
+
+## Connect With Me
+
+- Email: raima0101@gmail.com
+- LinkedIn: [Raima Islam](https://www.linkedin.com/in/raima-islam-798079415/)
+- GitHub: [raima069](https://github.com/raima069)
+
+---
+
+© 2026 Raima Islam. All Rights Reserved.
